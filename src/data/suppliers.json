@@ -1,0 +1,192 @@
+[
+  {
+    "id": "MFR-PN-001",
+    "name": "Pune Alloy Hub",
+    "category": "Metals & Alloys",
+    "lat": 18.625,
+    "lon": 73.805,
+    "rating": 92,
+    "status": "ACTIVE",
+    "sla_adherence": 96,
+    "avg_delay_hours": 12
+  },
+  {
+    "id": "MFR-PN-002",
+    "name": "Chakan Precision Parts",
+    "category": "Auto Components",
+    "lat": 18.751,
+    "lon": 73.855,
+    "rating": 88,
+    "status": "ACTIVE",
+    "sla_adherence": 94,
+    "avg_delay_hours": 18
+  },
+  {
+    "id": "MFR-PN-003",
+    "name": "Talegaon Steel Works",
+    "category": "Steel",
+    "lat": 18.73,
+    "lon": 73.66,
+    "rating": 85,
+    "status": "WATCH",
+    "sla_adherence": 89,
+    "avg_delay_hours": 42
+  },
+  {
+    "id": "MFR-MB-012",
+    "name": "Navi Mumbai Petrochem",
+    "category": "Chemicals",
+    "lat": 19.033,
+    "lon": 73.029,
+    "rating": 95,
+    "status": "ACTIVE",
+    "sla_adherence": 98,
+    "avg_delay_hours": 8
+  },
+  {
+    "id": "MFR-GJ-101",
+    "name": "Ahmedabad Textiles Ltd.",
+    "category": "Textiles",
+    "lat": 23.022,
+    "lon": 72.571,
+    "rating": 90,
+    "status": "ACTIVE",
+    "sla_adherence": 95,
+    "avg_delay_hours": 24
+  },
+  {
+    "id": "MFR-GJ-102",
+    "name": "Surat Diamond Exports",
+    "category": "Gems",
+    "lat": 21.17,
+    "lon": 72.831,
+    "rating": 98,
+    "status": "ACTIVE",
+    "sla_adherence": 99,
+    "avg_delay_hours": 4
+  },
+  {
+    "id": "MFR-GJ-105",
+    "name": "Dahej Chemical Consortium",
+    "category": "Chemicals",
+    "lat": 21.716,
+    "lon": 72.58,
+    "rating": 78,
+    "status": "CRITICAL",
+    "sla_adherence": 72,
+    "avg_delay_hours": 144
+  },
+  {
+    "id": "MFR-GJ-108",
+    "name": "Morbi Ceramic Tiles",
+    "category": "Ceramics",
+    "lat": 22.812,
+    "lon": 70.832,
+    "rating": 86,
+    "status": "ACTIVE",
+    "sla_adherence": 91,
+    "avg_delay_hours": 36
+  },
+  {
+    "id": "MFR-TN-201",
+    "name": "Sriperumbudur Electronics",
+    "category": "Electronics",
+    "lat": 12.969,
+    "lon": 79.948,
+    "rating": 94,
+    "status": "ACTIVE",
+    "sla_adherence": 97,
+    "avg_delay_hours": 10
+  },
+  {
+    "id": "MFR-TN-202",
+    "name": "Tiruppur Garment Co.",
+    "category": "Textiles",
+    "lat": 11.108,
+    "lon": 77.341,
+    "rating": 82,
+    "status": "WATCH",
+    "sla_adherence": 85,
+    "avg_delay_hours": 72
+  },
+  {
+    "id": "MFR-TN-205",
+    "name": "Coimbatore Foundry",
+    "category": "Castings",
+    "lat": 11.016,
+    "lon": 76.955,
+    "rating": 89,
+    "status": "ACTIVE",
+    "sla_adherence": 92,
+    "avg_delay_hours": 28
+  },
+  {
+    "id": "MFR-DL-301",
+    "name": "Manesar Auto Park",
+    "category": "Auto Components",
+    "lat": 28.351,
+    "lon": 76.942,
+    "rating": 91,
+    "status": "ACTIVE",
+    "sla_adherence": 93,
+    "avg_delay_hours": 20
+  },
+  {
+    "id": "MFR-DL-302",
+    "name": "Faridabad Heavy Engineering",
+    "category": "Machinery",
+    "lat": 28.408,
+    "lon": 77.317,
+    "rating": 84,
+    "status": "WATCH",
+    "sla_adherence": 88,
+    "avg_delay_hours": 56
+  },
+  {
+    "id": "MFR-DL-305",
+    "name": "Noida Electronics Hub",
+    "category": "Electronics",
+    "lat": 28.535,
+    "lon": 77.391,
+    "rating": 93,
+    "status": "ACTIVE",
+    "sla_adherence": 96,
+    "avg_delay_hours": 15
+  },
+  {
+    "id": "MFR-GL-401",
+    "name": "Shenzhen Microchips",
+    "category": "Semiconductors",
+    "lat": 22.543,
+    "lon": 114.057,
+    "country": "CN",
+    "rating": 96,
+    "status": "ACTIVE",
+    "sla_adherence": 98,
+    "avg_delay_hours": 48
+  },
+  {
+    "id": "MFR-GL-402",
+    "name": "Taiwan Semi Foundry",
+    "category": "Semiconductors",
+    "lat": 24.783,
+    "lon": 120.983,
+    "country": "TW",
+    "rating": 99,
+    "status": "ACTIVE",
+    "sla_adherence": 99,
+    "avg_delay_hours": 12
+  },
+  {
+    "id": "MFR-GL-405",
+    "name": "Stuttgart Precision Tech",
+    "category": "Automotive Tech",
+    "lat": 48.775,
+    "lon": 9.182,
+    "country": "DE",
+    "rating": 95,
+    "status": "ACTIVE",
+    "sla_adherence": 96,
+    "avg_delay_hours": 24
+  }
+]

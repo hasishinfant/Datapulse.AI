@@ -1,0 +1,77 @@
+[
+  {
+    "id": "EVT-2023-06-BIP",
+    "type": "WEATHER",
+    "name": "Cyclone Biparjoy",
+    "date": "2023-06-15",
+    "affected_nodes": [
+      "INMUN",
+      "INKRI",
+      "INPAV"
+    ],
+    "severity_index": 9.4,
+    "avg_delay_hours": 42,
+    "financial_impact_cr": 3.2,
+    "description": "Extremely severe cyclonic storm making landfall near Gujarat coast. Caused massive port congestions and total operational halts."
+  },
+  {
+    "id": "EVT-2021-03-SUE",
+    "type": "INFRASTRUCTURE",
+    "name": "Suez Canal Blockage (Ever Given)",
+    "date": "2021-03-23",
+    "affected_nodes": [
+      "NLRTM",
+      "SGSIN",
+      "AEJEA",
+      "INNSA"
+    ],
+    "severity_index": 9.8,
+    "avg_delay_hours": 168,
+    "financial_impact_cr": 45,
+    "description": "The 400-meter-long Ever Given wedged across the canal, blocking all traffic and creating massive cascading delays globally."
+  },
+  {
+    "id": "EVT-2022-12-CHN",
+    "type": "PANDEMIC",
+    "name": "Shenzhen Port Lockdown",
+    "date": "2022-12-10",
+    "affected_nodes": [
+      "CNSNZ",
+      "CNGGZ"
+    ],
+    "severity_index": 8.5,
+    "avg_delay_hours": 72,
+    "financial_impact_cr": 12.5,
+    "description": "Strict COVID-19 lockdowns in Shenzhen dramatically reduced processing capacity at Yantian and Shekou terminals."
+  },
+  {
+    "id": "EVT-2024-02-RED",
+    "type": "GEOPOLITICAL",
+    "name": "Red Sea Shipping Crisis",
+    "date": "2024-02-01",
+    "affected_nodes": [
+      "SAJED",
+      "ETASS",
+      "INNSA",
+      "NLRTM"
+    ],
+    "severity_index": 8.9,
+    "avg_delay_hours": 336,
+    "financial_impact_cr": 85,
+    "description": "Security threats in the Bab el-Mandeb strait forced major carriers to reroute around Africa, adding weeks to transit times."
+  },
+  {
+    "id": "EVT-2023-11-CHH",
+    "type": "LABOR",
+    "name": "Chennai Port Transport Strike",
+    "date": "2023-11-05",
+    "affected_nodes": [
+      "INMAA",
+      "INCCU"
+    ],
+    "severity_index": 6.5,
+    "avg_delay_hours": 36,
+    "financial_impact_cr": 1.1,
+    "description": "Local trailer and truck driver strike halted evacuation of containers from the port premises."
+  }
+]

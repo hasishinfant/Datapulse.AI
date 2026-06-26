@@ -1,0 +1,35 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-core: #172B36; 
+    --bg-elevated: #114C5A; 
+    --border: #FFC801; 
+    --text-main: #F1F6F4; 
+    --text-muted: #D9E8E2; 
+    --accent: #FFC801; 
+    --danger: #FF9932; 
+    --warning: #FFC801;
+    --safe: #D9E8E2;
+  }
+  
+  body {
+    background-color: var(--bg-core);
+    color: var(--text-main);
+  }
+}
+
+@layer utilities {
+  .text-main { color: var(--text-main); }
+  .text-muted { color: var(--text-muted); }
+  .border-main { border-color: var(--border); }
+  .bg-elevated { background-color: var(--bg-elevated); }
+  
+  .glass-panel {
+    background: rgba(24, 24, 27, 0.7);
+    backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+  }
+}

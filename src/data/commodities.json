@@ -1,0 +1,42 @@
+[
+  {
+    "id": "COM-COP-01",
+    "name": "Copper Cathodes",
+    "type": "METAL",
+    "volatility_index": 7.2,
+    "primary_source": "CL",
+    "typical_destination": "IN"
+  },
+  {
+    "id": "COM-STE-02",
+    "name": "Steel Scrap (HMS 1&2)",
+    "type": "METAL",
+    "volatility_index": 6.5,
+    "primary_source": "US",
+    "typical_destination": "IN"
+  },
+  {
+    "id": "COM-OIL-01",
+    "name": "Crude Oil (Brent)",
+    "type": "ENERGY",
+    "volatility_index": 8.9,
+    "primary_source": "AE",
+    "typical_destination": "IN"
+  },
+  {
+    "id": "COM-COT-01",
+    "name": "Raw Cotton",
+    "type": "AGRI",
+    "volatility_index": 5.4,
+    "primary_source": "IN",
+    "typical_destination": "BD"
+  },
+  {
+    "id": "COM-SEM-01",
+    "name": "Semiconductors (Auto)",
+    "type": "TECH",
+    "volatility_index": 9.1,
+    "primary_source": "TW",
+    "typical_destination": "DE"
+  }
+]

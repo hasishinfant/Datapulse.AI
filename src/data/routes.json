@@ -1,0 +1,26 @@
+[
+  {
+    "id": "RT-AE-IN-01",
+    "origin": "AEJEA",
+    "destination": "INMUN",
+    "distance_nm": 940,
+    "typical_transit_days": 3,
+    "risk_level": "LOW"
+  },
+  {
+    "id": "RT-CN-IN-01",
+    "origin": "CNSNZ",
+    "destination": "INNSA",
+    "distance_nm": 3800,
+    "typical_transit_days": 14,
+    "risk_level": "MEDIUM"
+  },
+  {
+    "id": "RT-IN-EU-01",
+    "origin": "INNSA",
+    "destination": "NLRTM",
+    "distance_nm": 6300,
+    "typical_transit_days": 22,
+    "risk_level": "HIGH"
+  }
+]
